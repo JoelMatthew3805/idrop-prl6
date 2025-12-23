@@ -1,0 +1,51 @@
+[2.368s] Invoking command in '/home/joler/idrop_arm_ws/src/parol6_arm': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_arm build --build-base /home/joler/idrop_arm_ws/build/parol6_arm/build install --record /home/joler/idrop_arm_ws/build/parol6_arm/install.log --single-version-externally-managed install_data
+[2.970s] running egg_info
+[2.971s] creating ../../build/parol6_arm/parol6_arm.egg-info
+[3.033s] writing ../../build/parol6_arm/parol6_arm.egg-info/PKG-INFO
+[3.033s] writing dependency_links to ../../build/parol6_arm/parol6_arm.egg-info/dependency_links.txt
+[3.034s] writing requirements to ../../build/parol6_arm/parol6_arm.egg-info/requires.txt
+[3.034s] writing top-level names to ../../build/parol6_arm/parol6_arm.egg-info/top_level.txt
+[3.034s] writing manifest file '../../build/parol6_arm/parol6_arm.egg-info/SOURCES.txt'
+[3.112s] reading manifest file '../../build/parol6_arm/parol6_arm.egg-info/SOURCES.txt'
+[3.113s] writing manifest file '../../build/parol6_arm/parol6_arm.egg-info/SOURCES.txt'
+[3.114s] running build
+[3.114s] running build_py
+[3.114s] creating /home/joler/idrop_arm_ws/build/parol6_arm/build
+[3.114s] creating /home/joler/idrop_arm_ws/build/parol6_arm/build/lib
+[3.115s] creating /home/joler/idrop_arm_ws/build/parol6_arm/build/lib/parol6_arm
+[3.115s] copying parol6_arm/__init__.py -> /home/joler/idrop_arm_ws/build/parol6_arm/build/lib/parol6_arm
+[3.115s] running install
+[3.126s] running install_lib
+[3.179s] creating /home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages/parol6_arm
+[3.179s] copying /home/joler/idrop_arm_ws/build/parol6_arm/build/lib/parol6_arm/__init__.py -> /home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages/parol6_arm
+[3.180s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages/parol6_arm/__init__.py to __init__.cpython-312.pyc
+[3.180s] running install_data
+[3.181s] creating /home/joler/idrop_arm_ws/install/parol6_arm/share/ament_index
+[3.181s] creating /home/joler/idrop_arm_ws/install/parol6_arm/share/ament_index/resource_index
+[3.182s] creating /home/joler/idrop_arm_ws/install/parol6_arm/share/ament_index/resource_index/packages
+[3.182s] copying resource/parol6_arm -> /home/joler/idrop_arm_ws/install/parol6_arm/share/ament_index/resource_index/packages
+[3.182s] copying package.xml -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm
+[3.182s] creating /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/launch
+[3.182s] copying launch/dem.launch.py -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/launch
+[3.183s] copying launch/rviz_sim.launch.py -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/launch
+[3.183s] creating /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/config
+[3.183s] copying config/joint_names_PAROL6.yaml -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/config
+[3.184s] creating /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/urdf
+[3.184s] copying urdf/PAROL6.urdf -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/urdf
+[3.184s] creating /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/meshes
+[3.184s] copying meshes/L6.STL -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/meshes
+[3.184s] copying meshes/L3.STL -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/meshes
+[3.185s] copying meshes/L1.STL -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/meshes
+[3.189s] copying meshes/L4.STL -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/meshes
+[3.190s] copying meshes/base_link.STL -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/meshes
+[3.195s] copying meshes/L2.STL -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/meshes
+[3.198s] copying meshes/L5.STL -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/meshes
+[3.200s] creating /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/test
+[3.201s] copying test/test_copyright.py -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/test
+[3.201s] copying test/test_flake8.py -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/test
+[3.202s] copying test/test_pep257.py -> /home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/test
+[3.202s] running install_egg_info
+[3.270s] Copying ../../build/parol6_arm/parol6_arm.egg-info to /home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages/parol6_arm-0.0.0-py3.12.egg-info
+[3.272s] running install_scripts
+[3.567s] writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_arm/install.log'
+[3.621s] Invoked command in '/home/joler/idrop_arm_ws/src/parol6_arm' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_arm build --build-base /home/joler/idrop_arm_ws/build/parol6_arm/build install --record /home/joler/idrop_arm_ws/build/parol6_arm/install.log --single-version-externally-managed install_data

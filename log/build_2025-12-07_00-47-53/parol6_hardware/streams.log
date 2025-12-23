@@ -1,0 +1,21 @@
+[0.562s] Invoking command in '/home/joler/idrop_arm_ws/src/parol6_hardware': AMENT_PREFIX_PATH=/home/joler/idrop_arm_ws/install/parol6_ik:${AMENT_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_hardware build --build-base /home/joler/idrop_arm_ws/build/parol6_hardware/build install --record /home/joler/idrop_arm_ws/build/parol6_hardware/install.log --single-version-externally-managed install_data
+[0.740s] running egg_info
+[0.754s] writing ../../build/parol6_hardware/parol6_hardware.egg-info/PKG-INFO
+[0.754s] writing dependency_links to ../../build/parol6_hardware/parol6_hardware.egg-info/dependency_links.txt
+[0.754s] writing entry points to ../../build/parol6_hardware/parol6_hardware.egg-info/entry_points.txt
+[0.755s] writing requirements to ../../build/parol6_hardware/parol6_hardware.egg-info/requires.txt
+[0.755s] writing top-level names to ../../build/parol6_hardware/parol6_hardware.egg-info/top_level.txt
+[0.783s] reading manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'
+[0.784s] writing manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'
+[0.784s] running build
+[0.784s] running build_py
+[0.784s] running install
+[0.789s] running install_lib
+[0.803s] running install_data
+[0.803s] running install_egg_info
+[0.818s] removing '/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware-0.0.0-py3.12.egg-info' (and everything under it)
+[0.819s] Copying ../../build/parol6_hardware/parol6_hardware.egg-info to /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware-0.0.0-py3.12.egg-info
+[0.819s] running install_scripts
+[0.912s] Installing hardware_interface script to /home/joler/idrop_arm_ws/install/parol6_hardware/bin
+[0.912s] writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_hardware/install.log'
+[0.931s] Invoked command in '/home/joler/idrop_arm_ws/src/parol6_hardware' returned '0': AMENT_PREFIX_PATH=/home/joler/idrop_arm_ws/install/parol6_ik:${AMENT_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_hardware build --build-base /home/joler/idrop_arm_ws/build/parol6_hardware/build install --record /home/joler/idrop_arm_ws/build/parol6_hardware/install.log --single-version-externally-managed install_data

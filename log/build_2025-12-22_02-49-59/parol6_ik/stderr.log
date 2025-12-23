@@ -1,0 +1,5 @@
+  File "/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik/ik_node.py", line 58
+    import rclpy
+    ^^^^^^
+SyntaxError: invalid syntax
+

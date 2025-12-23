@@ -1,0 +1,235 @@
+[1.564s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[1.565s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x72f9708a8ec0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72f97088b950>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72f97088b950>>, mixin_verb=('build',))
+[1.951s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.951s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.951s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.951s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.952s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.952s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.952s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/joler/idrop_arm_ws'
+[1.959s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.961s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.965s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.965s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.966s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.234s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.235s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[2.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[2.255s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[2.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[2.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[2.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[2.256s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[2.257s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[2.257s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[2.258s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[2.258s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[2.258s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[2.258s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[2.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[2.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extensions ['ignore', 'ignore_ament_install']
+[2.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extension 'ignore'
+[2.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extension 'ignore_ament_install'
+[2.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extensions ['colcon_pkg']
+[2.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extension 'colcon_pkg'
+[2.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extensions ['colcon_meta']
+[2.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extension 'colcon_meta'
+[2.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extensions ['ros']
+[2.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_arm) by extension 'ros'
+[2.292s] DEBUG:colcon.colcon_core.package_identification:Package 'src/parol6_arm' with type 'ros.ament_python' and name 'parol6_arm'
+[2.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extensions ['ignore', 'ignore_ament_install']
+[2.300s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extension 'ignore'
+[2.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extension 'ignore_ament_install'
+[2.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extensions ['colcon_pkg']
+[2.303s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extension 'colcon_pkg'
+[2.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extensions ['colcon_meta']
+[2.307s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extension 'colcon_meta'
+[2.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extensions ['ros']
+[2.308s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_hardware) by extension 'ros'
+[2.315s] DEBUG:colcon.colcon_core.package_identification:Package 'src/parol6_hardware' with type 'ros.ament_python' and name 'parol6_hardware'
+[2.316s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extensions ['ignore', 'ignore_ament_install']
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extension 'ignore'
+[2.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extension 'ignore_ament_install'
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extensions ['colcon_pkg']
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extension 'colcon_pkg'
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extensions ['colcon_meta']
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extension 'colcon_meta'
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extensions ['ros']
+[2.324s] Level 1:colcon.colcon_core.package_identification:_identify(src/parol6_ik) by extension 'ros'
+[2.336s] DEBUG:colcon.colcon_core.package_identification:Package 'src/parol6_ik' with type 'ros.ament_python' and name 'parol6_ik'
+[2.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.340s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.590s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.590s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.623s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/joler/idrop_arm_ws/install
+[2.655s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 477 installed packages in /opt/ros/jazzy
+[2.683s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[3.735s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'cmake_args' from command line to 'None'
+[3.740s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'cmake_target' from command line to 'None'
+[3.743s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.743s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'cmake_clean_cache' from command line to 'False'
+[3.744s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'cmake_clean_first' from command line to 'False'
+[3.744s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'cmake_force_configure' from command line to 'False'
+[3.744s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'ament_cmake_args' from command line to 'None'
+[3.744s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'catkin_cmake_args' from command line to 'None'
+[3.744s] Level 5:colcon.colcon_core.verb:set package 'parol6_arm' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.744s] DEBUG:colcon.colcon_core.verb:Building package 'parol6_arm' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joler/idrop_arm_ws/build/parol6_arm', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joler/idrop_arm_ws/install/parol6_arm', 'merge_install': False, 'path': '/home/joler/idrop_arm_ws/src/parol6_arm', 'symlink_install': False, 'test_result_base': None}
+[3.748s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'cmake_args' from command line to 'None'
+[3.748s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'cmake_target' from command line to 'None'
+[3.748s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.748s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[3.748s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[3.748s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[3.749s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[3.749s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[3.749s] Level 5:colcon.colcon_core.verb:set package 'parol6_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.749s] DEBUG:colcon.colcon_core.verb:Building package 'parol6_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joler/idrop_arm_ws/build/parol6_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joler/idrop_arm_ws/install/parol6_hardware', 'merge_install': False, 'path': '/home/joler/idrop_arm_ws/src/parol6_hardware', 'symlink_install': False, 'test_result_base': None}
+[3.758s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'cmake_args' from command line to 'None'
+[3.758s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'cmake_target' from command line to 'None'
+[3.758s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.758s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'cmake_clean_cache' from command line to 'False'
+[3.759s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'cmake_clean_first' from command line to 'False'
+[3.760s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'cmake_force_configure' from command line to 'False'
+[3.760s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'ament_cmake_args' from command line to 'None'
+[3.760s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'catkin_cmake_args' from command line to 'None'
+[3.760s] Level 5:colcon.colcon_core.verb:set package 'parol6_ik' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.760s] DEBUG:colcon.colcon_core.verb:Building package 'parol6_ik' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/joler/idrop_arm_ws/build/parol6_ik', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/joler/idrop_arm_ws/install/parol6_ik', 'merge_install': False, 'path': '/home/joler/idrop_arm_ws/src/parol6_ik', 'symlink_install': False, 'test_result_base': None}
+[3.766s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.774s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.779s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/joler/idrop_arm_ws/src/parol6_arm' with build type 'ament_python'
+[3.779s] Level 1:colcon.colcon_core.shell:create_environment_hook('parol6_arm', 'ament_prefix_path')
+[3.805s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/hook/ament_prefix_path.ps1'
+[3.818s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/hook/ament_prefix_path.dsv'
+[3.828s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/hook/ament_prefix_path.sh'
+[3.836s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.836s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.891s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/joler/idrop_arm_ws/src/parol6_hardware' with build type 'ament_python'
+[3.892s] Level 1:colcon.colcon_core.shell:create_environment_hook('parol6_hardware', 'ament_prefix_path')
+[3.896s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/ament_prefix_path.ps1'
+[3.902s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/ament_prefix_path.dsv'
+[3.906s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/ament_prefix_path.sh'
+[3.917s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.917s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.994s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/joler/idrop_arm_ws/src/parol6_ik' with build type 'ament_python'
+[3.995s] Level 1:colcon.colcon_core.shell:create_environment_hook('parol6_ik', 'ament_prefix_path')
+[3.996s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/hook/ament_prefix_path.ps1'
+[3.997s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/hook/ament_prefix_path.dsv'
+[4.009s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/hook/ament_prefix_path.sh'
+[4.011s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.011s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.176s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/joler/idrop_arm_ws/src/parol6_arm'
+[7.184s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.185s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.312s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/joler/idrop_arm_ws/src/parol6_hardware'
+[10.318s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.321s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[13.359s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/joler/idrop_arm_ws/src/parol6_ik'
+[13.360s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.360s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.955s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joler/idrop_arm_ws/src/parol6_hardware': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_hardware build --build-base /home/joler/idrop_arm_ws/build/parol6_hardware/build install --record /home/joler/idrop_arm_ws/build/parol6_hardware/install.log --single-version-externally-managed install_data
+[18.977s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joler/idrop_arm_ws/src/parol6_arm': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_arm build --build-base /home/joler/idrop_arm_ws/build/parol6_arm/build install --record /home/joler/idrop_arm_ws/build/parol6_arm/install.log --single-version-externally-managed install_data
+[23.008s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/joler/idrop_arm_ws/src/parol6_ik': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_ik/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_ik build --build-base /home/joler/idrop_arm_ws/build/parol6_ik/build install --record /home/joler/idrop_arm_ws/build/parol6_ik/install.log --single-version-externally-managed install_data
+[24.186s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joler/idrop_arm_ws/src/parol6_hardware' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_hardware build --build-base /home/joler/idrop_arm_ws/build/parol6_hardware/build install --record /home/joler/idrop_arm_ws/build/parol6_hardware/install.log --single-version-externally-managed install_data
+[24.194s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_hardware' for CMake module files
+[24.200s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_hardware' for CMake config files
+[24.208s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_hardware/lib'
+[24.210s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_hardware/bin'
+[24.211s] Level 1:colcon.colcon_core.shell:create_environment_hook('parol6_hardware', 'path')
+[24.211s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/path.ps1'
+[24.219s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/path.dsv'
+[24.220s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/path.sh'
+[24.223s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_hardware/lib/pkgconfig/parol6_hardware.pc'
+[24.225s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages'
+[24.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('parol6_hardware', 'pythonpath')
+[24.226s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/pythonpath.ps1'
+[24.232s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/pythonpath.dsv'
+[24.235s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/pythonpath.sh'
+[24.241s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_hardware/bin'
+[24.242s] Level 1:colcon.colcon_core.shell:create_environment_hook('parol6_hardware', 'pythonscriptspath')
+[24.242s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/pythonscriptspath.ps1'
+[24.247s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/pythonscriptspath.dsv'
+[24.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/hook/pythonscriptspath.sh'
+[24.254s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(parol6_hardware)
+[24.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/package.ps1'
+[24.265s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/package.dsv'
+[24.271s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/package.sh'
+[24.278s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/package.bash'
+[24.284s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/package.zsh'
+[24.294s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joler/idrop_arm_ws/install/parol6_hardware/share/colcon-core/packages/parol6_hardware)
+[29.109s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_arm' for CMake module files
+[29.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joler/idrop_arm_ws/src/parol6_arm' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_arm build --build-base /home/joler/idrop_arm_ws/build/parol6_arm/build install --record /home/joler/idrop_arm_ws/build/parol6_arm/install.log --single-version-externally-managed install_data
+[29.121s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_arm' for CMake config files
+[29.123s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_arm/lib'
+[29.124s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_arm/bin'
+[29.124s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_arm/lib/pkgconfig/parol6_arm.pc'
+[29.132s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages'
+[29.132s] Level 1:colcon.colcon_core.shell:create_environment_hook('parol6_arm', 'pythonpath')
+[29.133s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/hook/pythonpath.ps1'
+[29.143s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/hook/pythonpath.dsv'
+[29.144s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/hook/pythonpath.sh'
+[29.153s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_arm/bin'
+[29.153s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(parol6_arm)
+[29.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/package.ps1'
+[29.167s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/package.dsv'
+[29.179s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/package.sh'
+[29.184s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/package.bash'
+[29.191s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_arm/share/parol6_arm/package.zsh'
+[29.194s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joler/idrop_arm_ws/install/parol6_arm/share/colcon-core/packages/parol6_arm)
+[31.084s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_ik' for CMake module files
+[31.094s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_ik' for CMake config files
+[31.089s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/joler/idrop_arm_ws/src/parol6_ik' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_ik/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_ik build --build-base /home/joler/idrop_arm_ws/build/parol6_ik/build install --record /home/joler/idrop_arm_ws/build/parol6_ik/install.log --single-version-externally-managed install_data
+[31.104s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_ik/lib'
+[31.104s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_ik/bin'
+[31.104s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_ik/lib/pkgconfig/parol6_ik.pc'
+[31.105s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages'
+[31.105s] Level 1:colcon.colcon_core.shell:create_environment_hook('parol6_ik', 'pythonpath')
+[31.115s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/hook/pythonpath.ps1'
+[31.117s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/hook/pythonpath.dsv'
+[31.125s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/hook/pythonpath.sh'
+[31.127s] Level 1:colcon.colcon_core.environment:checking '/home/joler/idrop_arm_ws/install/parol6_ik/bin'
+[31.127s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(parol6_ik)
+[31.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/package.ps1'
+[31.138s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/package.dsv'
+[31.142s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/package.sh'
+[31.144s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/package.bash'
+[31.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/package.zsh'
+[31.155s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/joler/idrop_arm_ws/install/parol6_ik/share/colcon-core/packages/parol6_ik)
+[31.159s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[31.159s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[31.159s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[31.160s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[31.211s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[31.212s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[31.212s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[31.295s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[31.297s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/joler/idrop_arm_ws/install/local_setup.ps1'
+[31.314s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/joler/idrop_arm_ws/install/_local_setup_util_ps1.py'
+[31.328s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/joler/idrop_arm_ws/install/setup.ps1'
+[31.341s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/joler/idrop_arm_ws/install/local_setup.sh'
+[31.348s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/joler/idrop_arm_ws/install/_local_setup_util_sh.py'
+[31.355s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/joler/idrop_arm_ws/install/setup.sh'
+[31.363s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/joler/idrop_arm_ws/install/local_setup.bash'
+[31.369s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/joler/idrop_arm_ws/install/setup.bash'
+[31.378s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/joler/idrop_arm_ws/install/local_setup.zsh'
+[31.384s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/joler/idrop_arm_ws/install/setup.zsh'

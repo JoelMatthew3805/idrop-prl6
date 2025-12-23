@@ -1,0 +1,341 @@
+[0.000000] (-) TimerEvent: {}
+[0.013679] (parol6_arm) JobQueued: {'identifier': 'parol6_arm', 'dependencies': OrderedDict()}
+[0.013855] (parol6_hardware) JobQueued: {'identifier': 'parol6_hardware', 'dependencies': OrderedDict()}
+[0.013934] (parol6_ik) JobQueued: {'identifier': 'parol6_ik', 'dependencies': OrderedDict()}
+[0.013997] (parol6_arm) JobStarted: {'identifier': 'parol6_arm'}
+[0.099838] (-) TimerEvent: {}
+[0.121744] (parol6_hardware) JobStarted: {'identifier': 'parol6_hardware'}
+[0.211278] (-) TimerEvent: {}
+[0.236502] (parol6_ik) JobStarted: {'identifier': 'parol6_ik'}
+[0.315814] (-) TimerEvent: {}
+[0.417731] (-) TimerEvent: {}
+[0.518278] (-) TimerEvent: {}
+[0.618887] (-) TimerEvent: {}
+[0.722363] (-) TimerEvent: {}
+[0.825955] (-) TimerEvent: {}
+[0.932557] (-) TimerEvent: {}
+[1.033097] (-) TimerEvent: {}
+[1.133647] (-) TimerEvent: {}
+[1.234578] (-) TimerEvent: {}
+[1.338844] (-) TimerEvent: {}
+[1.442068] (-) TimerEvent: {}
+[1.542649] (-) TimerEvent: {}
+[1.645212] (-) TimerEvent: {}
+[1.748599] (-) TimerEvent: {}
+[1.851831] (-) TimerEvent: {}
+[1.958373] (-) TimerEvent: {}
+[2.059638] (-) TimerEvent: {}
+[2.162626] (-) TimerEvent: {}
+[2.263389] (-) TimerEvent: {}
+[2.370873] (-) TimerEvent: {}
+[2.471457] (-) TimerEvent: {}
+[2.574442] (-) TimerEvent: {}
+[2.677716] (-) TimerEvent: {}
+[2.779710] (-) TimerEvent: {}
+[2.884821] (-) TimerEvent: {}
+[2.988839] (-) TimerEvent: {}
+[3.092937] (-) TimerEvent: {}
+[3.193814] (-) TimerEvent: {}
+[3.299838] (-) TimerEvent: {}
+[3.406629] (-) TimerEvent: {}
+[3.514175] (-) TimerEvent: {}
+[3.615398] (-) TimerEvent: {}
+[3.719988] (-) TimerEvent: {}
+[3.820595] (-) TimerEvent: {}
+[3.923166] (-) TimerEvent: {}
+[4.026342] (-) TimerEvent: {}
+[4.128113] (-) TimerEvent: {}
+[4.231211] (-) TimerEvent: {}
+[4.333581] (-) TimerEvent: {}
+[4.436779] (-) TimerEvent: {}
+[4.538621] (-) TimerEvent: {}
+[4.640354] (-) TimerEvent: {}
+[4.742738] (-) TimerEvent: {}
+[4.846635] (-) TimerEvent: {}
+[4.954970] (-) TimerEvent: {}
+[5.057872] (-) TimerEvent: {}
+[5.161224] (-) TimerEvent: {}
+[5.262436] (-) TimerEvent: {}
+[5.366877] (-) TimerEvent: {}
+[5.473896] (-) TimerEvent: {}
+[5.576735] (-) TimerEvent: {}
+[5.678269] (-) TimerEvent: {}
+[5.778835] (-) TimerEvent: {}
+[5.881636] (-) TimerEvent: {}
+[5.982214] (-) TimerEvent: {}
+[6.085715] (-) TimerEvent: {}
+[6.187943] (-) TimerEvent: {}
+[6.291101] (-) TimerEvent: {}
+[6.393632] (-) TimerEvent: {}
+[6.495679] (-) TimerEvent: {}
+[6.602258] (-) TimerEvent: {}
+[6.702810] (-) TimerEvent: {}
+[6.808633] (-) TimerEvent: {}
+[6.910652] (-) TimerEvent: {}
+[7.014060] (-) TimerEvent: {}
+[7.114838] (-) TimerEvent: {}
+[7.221002] (-) TimerEvent: {}
+[7.325637] (-) TimerEvent: {}
+[7.431228] (-) TimerEvent: {}
+[7.535110] (-) TimerEvent: {}
+[7.636902] (-) TimerEvent: {}
+[7.737447] (-) TimerEvent: {}
+[7.839027] (-) TimerEvent: {}
+[7.943928] (-) TimerEvent: {}
+[8.044508] (-) TimerEvent: {}
+[8.149635] (-) TimerEvent: {}
+[8.251889] (-) TimerEvent: {}
+[8.352752] (-) TimerEvent: {}
+[8.455426] (-) TimerEvent: {}
+[8.555987] (-) TimerEvent: {}
+[8.667706] (-) TimerEvent: {}
+[8.774620] (-) TimerEvent: {}
+[8.881137] (-) TimerEvent: {}
+[8.985634] (-) TimerEvent: {}
+[9.087106] (-) TimerEvent: {}
+[9.187803] (-) TimerEvent: {}
+[9.289614] (-) TimerEvent: {}
+[9.390196] (-) TimerEvent: {}
+[9.490817] (-) TimerEvent: {}
+[9.593707] (-) TimerEvent: {}
+[9.704960] (-) TimerEvent: {}
+[9.805575] (-) TimerEvent: {}
+[9.911694] (-) TimerEvent: {}
+[10.013648] (-) TimerEvent: {}
+[10.114295] (-) TimerEvent: {}
+[10.214975] (-) TimerEvent: {}
+[10.316852] (-) TimerEvent: {}
+[10.417419] (-) TimerEvent: {}
+[10.519650] (-) TimerEvent: {}
+[10.628633] (-) TimerEvent: {}
+[10.729205] (-) TimerEvent: {}
+[10.829784] (-) TimerEvent: {}
+[10.930387] (-) TimerEvent: {}
+[11.034842] (-) TimerEvent: {}
+[11.138632] (-) TimerEvent: {}
+[11.240628] (-) TimerEvent: {}
+[11.341392] (-) TimerEvent: {}
+[11.444061] (-) TimerEvent: {}
+[11.548527] (-) TimerEvent: {}
+[11.649077] (-) TimerEvent: {}
+[11.754979] (-) TimerEvent: {}
+[11.855890] (-) TimerEvent: {}
+[11.961635] (-) TimerEvent: {}
+[12.062522] (-) TimerEvent: {}
+[12.168289] (-) TimerEvent: {}
+[12.269018] (-) TimerEvent: {}
+[12.372476] (-) TimerEvent: {}
+[12.474651] (-) TimerEvent: {}
+[12.577637] (-) TimerEvent: {}
+[12.681910] (-) TimerEvent: {}
+[12.785632] (-) TimerEvent: {}
+[12.893636] (-) TimerEvent: {}
+[12.994226] (-) TimerEvent: {}
+[13.094825] (-) TimerEvent: {}
+[13.200852] (-) TimerEvent: {}
+[13.305594] (-) TimerEvent: {}
+[13.407130] (-) TimerEvent: {}
+[13.511235] (-) TimerEvent: {}
+[13.615638] (-) TimerEvent: {}
+[13.718640] (-) TimerEvent: {}
+[13.819472] (-) TimerEvent: {}
+[13.920975] (-) TimerEvent: {}
+[14.026637] (-) TimerEvent: {}
+[14.127363] (-) TimerEvent: {}
+[14.173521] (parol6_hardware) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/parol6_hardware', 'build', '--build-base', '/home/joler/idrop_arm_ws/build/parol6_hardware/build', 'install', '--record', '/home/joler/idrop_arm_ws/build/parol6_hardware/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/joler/idrop_arm_ws/src/parol6_hardware', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'joler', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/joler', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/joler', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2595', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/joler/miniconda3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/joler/idrop_arm_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'joler', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'joler', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/home/joler/idrop_arm_ws/install/parol6_hardware/bin:/home/joler/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/joler-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:@/tmp/.ICE-unix/2554,unix/joler-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:/tmp/.ICE-unix/2554', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/9583e9dc_aa68_430c_b02f_1343d5802a75', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RVA3G3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.132', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '30', 'AMENT_PREFIX_PATH': '/home/joler/idrop_arm_ws/install/parol6_ik:/home/joler/idrop_arm_ws/install/parol6_hardware:/home/joler/idrop_arm_ws/install/parol6_arm:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/joler/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', '_CONDA_EXE': '/home/joler/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/joler/idrop_arm_ws/build/parol6_hardware', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/joler/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[14.321959] (-) TimerEvent: {}
+[14.422516] (-) TimerEvent: {}
+[14.523063] (-) TimerEvent: {}
+[14.626848] (-) TimerEvent: {}
+[14.733852] (-) TimerEvent: {}
+[14.836637] (-) TimerEvent: {}
+[14.940852] (-) TimerEvent: {}
+[15.041735] (-) TimerEvent: {}
+[15.147382] (-) TimerEvent: {}
+[15.202382] (parol6_arm) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/parol6_arm', 'build', '--build-base', '/home/joler/idrop_arm_ws/build/parol6_arm/build', 'install', '--record', '/home/joler/idrop_arm_ws/build/parol6_arm/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/joler/idrop_arm_ws/src/parol6_arm', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'joler', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/joler', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/joler', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2595', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/joler/miniconda3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/joler/idrop_arm_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'joler', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'joler', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/home/joler/idrop_arm_ws/install/parol6_hardware/bin:/home/joler/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/joler-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:@/tmp/.ICE-unix/2554,unix/joler-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:/tmp/.ICE-unix/2554', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/9583e9dc_aa68_430c_b02f_1343d5802a75', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RVA3G3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.132', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '30', 'AMENT_PREFIX_PATH': '/home/joler/idrop_arm_ws/install/parol6_ik:/home/joler/idrop_arm_ws/install/parol6_hardware:/home/joler/idrop_arm_ws/install/parol6_arm:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/joler/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', '_CONDA_EXE': '/home/joler/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/joler/idrop_arm_ws/build/parol6_arm', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/joler/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/joler/idrop_arm_ws/build/parol6_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[15.247618] (-) TimerEvent: {}
+[15.352331] (-) TimerEvent: {}
+[15.452922] (-) TimerEvent: {}
+[15.557131] (-) TimerEvent: {}
+[15.661982] (-) TimerEvent: {}
+[15.767201] (-) TimerEvent: {}
+[15.869641] (-) TimerEvent: {}
+[15.970519] (-) TimerEvent: {}
+[16.077920] (-) TimerEvent: {}
+[16.179765] (-) TimerEvent: {}
+[16.282642] (-) TimerEvent: {}
+[16.336916] (parol6_hardware) StdoutLine: {'line': b'running egg_info\n'}
+[16.383065] (-) TimerEvent: {}
+[16.489413] (-) TimerEvent: {}
+[16.593675] (-) TimerEvent: {}
+[16.689792] (parol6_hardware) StdoutLine: {'line': b'writing ../../build/parol6_hardware/parol6_hardware.egg-info/PKG-INFO\n'}
+[16.696162] (parol6_hardware) StdoutLine: {'line': b'writing dependency_links to ../../build/parol6_hardware/parol6_hardware.egg-info/dependency_links.txt\n'}
+[16.696658] (-) TimerEvent: {}
+[16.703706] (parol6_hardware) StdoutLine: {'line': b'writing entry points to ../../build/parol6_hardware/parol6_hardware.egg-info/entry_points.txt\n'}
+[16.704202] (parol6_hardware) StdoutLine: {'line': b'writing requirements to ../../build/parol6_hardware/parol6_hardware.egg-info/requires.txt\n'}
+[16.704508] (parol6_hardware) StdoutLine: {'line': b'writing top-level names to ../../build/parol6_hardware/parol6_hardware.egg-info/top_level.txt\n'}
+[16.803123] (-) TimerEvent: {}
+[16.903702] (-) TimerEvent: {}
+[17.004596] (-) TimerEvent: {}
+[17.106643] (-) TimerEvent: {}
+[17.212742] (-) TimerEvent: {}
+[17.317256] (-) TimerEvent: {}
+[17.420682] (-) TimerEvent: {}
+[17.523634] (-) TimerEvent: {}
+[17.581723] (parol6_hardware) StdoutLine: {'line': b"reading manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'\n"}
+[17.590617] (parol6_hardware) StdoutLine: {'line': b"writing manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'\n"}
+[17.591091] (parol6_hardware) StdoutLine: {'line': b'running build\n'}
+[17.591397] (parol6_hardware) StdoutLine: {'line': b'running build_py\n'}
+[17.599629] (parol6_hardware) StdoutLine: {'line': b'running install\n'}
+[17.624759] (-) TimerEvent: {}
+[17.709830] (parol6_hardware) StdoutLine: {'line': b'running install_lib\n'}
+[17.724984] (-) TimerEvent: {}
+[17.825624] (-) TimerEvent: {}
+[17.932722] (-) TimerEvent: {}
+[18.034712] (-) TimerEvent: {}
+[18.083717] (parol6_hardware) StdoutLine: {'line': b'running install_data\n'}
+[18.084213] (parol6_hardware) StdoutLine: {'line': b'running install_egg_info\n'}
+[18.134835] (-) TimerEvent: {}
+[18.236792] (-) TimerEvent: {}
+[18.339638] (-) TimerEvent: {}
+[18.444673] (-) TimerEvent: {}
+[18.459742] (parol6_hardware) StdoutLine: {'line': b"removing '/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[18.460219] (parol6_hardware) StdoutLine: {'line': b'Copying ../../build/parol6_hardware/parol6_hardware.egg-info to /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware-0.0.0-py3.12.egg-info\n'}
+[18.475759] (parol6_hardware) StdoutLine: {'line': b'running install_scripts\n'}
+[18.544794] (-) TimerEvent: {}
+[18.651701] (-) TimerEvent: {}
+[18.753049] (-) TimerEvent: {}
+[18.854630] (-) TimerEvent: {}
+[18.959110] (-) TimerEvent: {}
+[19.062640] (-) TimerEvent: {}
+[19.166634] (-) TimerEvent: {}
+[19.231416] (parol6_ik) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/parol6_ik', 'build', '--build-base', '/home/joler/idrop_arm_ws/build/parol6_ik/build', 'install', '--record', '/home/joler/idrop_arm_ws/build/parol6_ik/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/joler/idrop_arm_ws/src/parol6_ik', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'joler', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/joler', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/joler', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '2595', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/joler/miniconda3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/joler/idrop_arm_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'joler', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'joler', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/home/joler/idrop_arm_ws/install/parol6_hardware/bin:/home/joler/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/joler-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:@/tmp/.ICE-unix/2554,unix/joler-ASUS-TUF-Gaming-F15-FX506HC-FX506HC:/tmp/.ICE-unix/2554', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/9583e9dc_aa68_430c_b02f_1343d5802a75', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RVA3G3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.132', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'ROS_DOMAIN_ID': '30', 'AMENT_PREFIX_PATH': '/home/joler/idrop_arm_ws/install/parol6_ik:/home/joler/idrop_arm_ws/install/parol6_hardware:/home/joler/idrop_arm_ws/install/parol6_arm:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/joler/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', '_CONDA_EXE': '/home/joler/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/joler/idrop_arm_ws/build/parol6_ik', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/joler/miniconda3/bin/conda', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/joler/idrop_arm_ws/build/parol6_ik/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[19.273636] (-) TimerEvent: {}
+[19.375637] (-) TimerEvent: {}
+[19.477642] (-) TimerEvent: {}
+[19.578224] (-) TimerEvent: {}
+[19.680637] (-) TimerEvent: {}
+[19.786457] (-) TimerEvent: {}
+[19.890680] (-) TimerEvent: {}
+[19.991303] (-) TimerEvent: {}
+[20.094631] (-) TimerEvent: {}
+[20.197640] (-) TimerEvent: {}
+[20.200670] (parol6_hardware) StdoutLine: {'line': b'Installing hardware_interface script to /home/joler/idrop_arm_ws/install/parol6_hardware/bin\n'}
+[20.204834] (parol6_hardware) StdoutLine: {'line': b"writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_hardware/install.log'\n"}
+[20.301457] (-) TimerEvent: {}
+[20.414972] (parol6_hardware) CommandEnded: {'returncode': 0}
+[20.416122] (-) TimerEvent: {}
+[20.466279] (parol6_arm) StdoutLine: {'line': b'running egg_info\n'}
+[20.517766] (-) TimerEvent: {}
+[20.528214] (parol6_hardware) JobEnded: {'identifier': 'parol6_hardware', 'rc': 0}
+[20.619717] (-) TimerEvent: {}
+[20.723633] (-) TimerEvent: {}
+[20.824203] (-) TimerEvent: {}
+[20.928470] (-) TimerEvent: {}
+[20.934303] (parol6_arm) StdoutLine: {'line': b'writing ../../build/parol6_arm/parol6_arm.egg-info/PKG-INFO\n'}
+[20.944981] (parol6_arm) StdoutLine: {'line': b'writing dependency_links to ../../build/parol6_arm/parol6_arm.egg-info/dependency_links.txt\n'}
+[20.945517] (parol6_arm) StdoutLine: {'line': b'writing requirements to ../../build/parol6_arm/parol6_arm.egg-info/requires.txt\n'}
+[20.951643] (parol6_arm) StdoutLine: {'line': b'writing top-level names to ../../build/parol6_arm/parol6_arm.egg-info/top_level.txt\n'}
+[21.034089] (-) TimerEvent: {}
+[21.137040] (-) TimerEvent: {}
+[21.239321] (-) TimerEvent: {}
+[21.339869] (-) TimerEvent: {}
+[21.440935] (-) TimerEvent: {}
+[21.541642] (-) TimerEvent: {}
+[21.645847] (-) TimerEvent: {}
+[21.693511] (parol6_arm) StdoutLine: {'line': b"reading manifest file '../../build/parol6_arm/parol6_arm.egg-info/SOURCES.txt'\n"}
+[21.709656] (parol6_arm) StdoutLine: {'line': b"writing manifest file '../../build/parol6_arm/parol6_arm.egg-info/SOURCES.txt'\n"}
+[21.711237] (parol6_arm) StdoutLine: {'line': b'running build\n'}
+[21.711842] (parol6_arm) StdoutLine: {'line': b'running build_py\n'}
+[21.724677] (parol6_arm) StdoutLine: {'line': b'running install\n'}
+[21.745978] (-) TimerEvent: {}
+[21.827635] (parol6_arm) StdoutLine: {'line': b'running install_lib\n'}
+[21.846896] (-) TimerEvent: {}
+[21.957641] (-) TimerEvent: {}
+[22.060116] (-) TimerEvent: {}
+[22.160700] (-) TimerEvent: {}
+[22.227587] (parol6_arm) StdoutLine: {'line': b'running install_data\n'}
+[22.235881] (parol6_arm) StdoutLine: {'line': b'running install_egg_info\n'}
+[22.266644] (-) TimerEvent: {}
+[22.371462] (-) TimerEvent: {}
+[22.472033] (-) TimerEvent: {}
+[22.580642] (-) TimerEvent: {}
+[22.607442] (parol6_arm) StdoutLine: {'line': b"removing '/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages/parol6_arm-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[22.611970] (parol6_arm) StdoutLine: {'line': b'Copying ../../build/parol6_arm/parol6_arm.egg-info to /home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages/parol6_arm-0.0.0-py3.12.egg-info\n'}
+[22.633635] (parol6_arm) StdoutLine: {'line': b'running install_scripts\n'}
+[22.681134] (-) TimerEvent: {}
+[22.781708] (-) TimerEvent: {}
+[22.886890] (-) TimerEvent: {}
+[22.990144] (-) TimerEvent: {}
+[23.090664] (-) TimerEvent: {}
+[23.198108] (parol6_ik) StdoutLine: {'line': b'running egg_info\n'}
+[23.198718] (-) TimerEvent: {}
+[23.299182] (-) TimerEvent: {}
+[23.404658] (-) TimerEvent: {}
+[23.505486] (-) TimerEvent: {}
+[23.606418] (-) TimerEvent: {}
+[23.656022] (parol6_ik) StdoutLine: {'line': b'writing ../../build/parol6_ik/parol6_ik.egg-info/PKG-INFO\n'}
+[23.656575] (parol6_ik) StdoutLine: {'line': b'writing dependency_links to ../../build/parol6_ik/parol6_ik.egg-info/dependency_links.txt\n'}
+[23.669629] (parol6_ik) StdoutLine: {'line': b'writing entry points to ../../build/parol6_ik/parol6_ik.egg-info/entry_points.txt\n'}
+[23.670129] (parol6_ik) StdoutLine: {'line': b'writing requirements to ../../build/parol6_ik/parol6_ik.egg-info/requires.txt\n'}
+[23.670739] (parol6_ik) StdoutLine: {'line': b'writing top-level names to ../../build/parol6_ik/parol6_ik.egg-info/top_level.txt\n'}
+[23.712638] (-) TimerEvent: {}
+[23.813392] (-) TimerEvent: {}
+[23.913957] (-) TimerEvent: {}
+[24.017377] (-) TimerEvent: {}
+[24.117972] (-) TimerEvent: {}
+[24.224637] (-) TimerEvent: {}
+[24.325206] (-) TimerEvent: {}
+[24.336635] (parol6_ik) StdoutLine: {'line': b"reading manifest file '../../build/parol6_ik/parol6_ik.egg-info/SOURCES.txt'\n"}
+[24.344406] (parol6_ik) StdoutLine: {'line': b"writing manifest file '../../build/parol6_ik/parol6_ik.egg-info/SOURCES.txt'\n"}
+[24.350990] (parol6_ik) StdoutLine: {'line': b'running build\n'}
+[24.352873] (parol6_ik) StdoutLine: {'line': b'running build_py\n'}
+[24.353262] (parol6_ik) StdoutLine: {'line': b'running install\n'}
+[24.426639] (-) TimerEvent: {}
+[24.446224] (parol6_ik) StdoutLine: {'line': b'running install_lib\n'}
+[24.530280] (-) TimerEvent: {}
+[24.630864] (-) TimerEvent: {}
+[24.731761] (-) TimerEvent: {}
+[24.827311] (parol6_ik) StdoutLine: {'line': b'running install_data\n'}
+[24.831886] (-) TimerEvent: {}
+[24.838018] (parol6_ik) StdoutLine: {'line': b'copying launch/ik_rviz.launch.py -> /home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/launch\n'}
+[24.840380] (parol6_ik) StdoutLine: {'line': b'running install_egg_info\n'}
+[24.933187] (-) TimerEvent: {}
+[24.975677] (parol6_arm) StdoutLine: {'line': b"writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_arm/install.log'\n"}
+[25.033685] (-) TimerEvent: {}
+[25.134399] (-) TimerEvent: {}
+[25.238311] (-) TimerEvent: {}
+[25.253766] (parol6_ik) StdoutLine: {'line': b"removing '/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[25.254282] (parol6_ik) StdoutLine: {'line': b'Copying ../../build/parol6_ik/parol6_ik.egg-info to /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik-0.0.0-py3.12.egg-info\n'}
+[25.266979] (parol6_ik) StdoutLine: {'line': b'running install_scripts\n'}
+[25.345928] (parol6_arm) CommandEnded: {'returncode': 0}
+[25.347050] (-) TimerEvent: {}
+[25.433923] (parol6_arm) JobEnded: {'identifier': 'parol6_arm', 'rc': 0}
+[25.451959] (-) TimerEvent: {}
+[25.553418] (-) TimerEvent: {}
+[25.657906] (-) TimerEvent: {}
+[25.761403] (-) TimerEvent: {}
+[25.863101] (-) TimerEvent: {}
+[25.963748] (-) TimerEvent: {}
+[26.066597] (-) TimerEvent: {}
+[26.175659] (-) TimerEvent: {}
+[26.278694] (-) TimerEvent: {}
+[26.379333] (-) TimerEvent: {}
+[26.480953] (-) TimerEvent: {}
+[26.581627] (-) TimerEvent: {}
+[26.683883] (-) TimerEvent: {}
+[26.788638] (-) TimerEvent: {}
+[26.890377] (-) TimerEvent: {}
+[26.991158] (-) TimerEvent: {}
+[27.051833] (parol6_ik) StdoutLine: {'line': b'Installing arm_homing_publisher script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik\n'}
+[27.054955] (parol6_ik) StdoutLine: {'line': b'Installing circular_motion_planner script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik\n'}
+[27.055565] (parol6_ik) StdoutLine: {'line': b'Installing ik_node script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik\n'}
+[27.057805] (parol6_ik) StdoutLine: {'line': b'Installing joint_trajectory_to_joint_state script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik\n'}
+[27.059915] (parol6_ik) StdoutLine: {'line': b'Installing test_joint_publisher script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik\n'}
+[27.060290] (parol6_ik) StdoutLine: {'line': b"writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_ik/install.log'\n"}
+[27.091327] (-) TimerEvent: {}
+[27.196650] (-) TimerEvent: {}
+[27.297233] (-) TimerEvent: {}
+[27.314781] (parol6_ik) CommandEnded: {'returncode': 0}
+[27.389235] (parol6_ik) JobEnded: {'identifier': 'parol6_ik', 'rc': 0}
+[27.393336] (-) EventReactorShutdown: {}

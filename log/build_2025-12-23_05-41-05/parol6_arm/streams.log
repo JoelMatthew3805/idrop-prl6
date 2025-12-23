@@ -1,0 +1,19 @@
+[1.595s] Invoking command in '/home/joler/idrop_arm_ws/src/parol6_arm': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_arm build --build-base /home/joler/idrop_arm_ws/build/parol6_arm/build install --record /home/joler/idrop_arm_ws/build/parol6_arm/install.log --single-version-externally-managed install_data
+[1.919s] running egg_info
+[1.945s] writing ../../build/parol6_arm/parol6_arm.egg-info/PKG-INFO
+[1.945s] writing dependency_links to ../../build/parol6_arm/parol6_arm.egg-info/dependency_links.txt
+[1.946s] writing requirements to ../../build/parol6_arm/parol6_arm.egg-info/requires.txt
+[1.946s] writing top-level names to ../../build/parol6_arm/parol6_arm.egg-info/top_level.txt
+[1.995s] reading manifest file '../../build/parol6_arm/parol6_arm.egg-info/SOURCES.txt'
+[1.996s] writing manifest file '../../build/parol6_arm/parol6_arm.egg-info/SOURCES.txt'
+[1.997s] running build
+[1.997s] running build_py
+[1.997s] running install
+[2.005s] running install_lib
+[2.032s] running install_data
+[2.032s] running install_egg_info
+[2.061s] removing '/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages/parol6_arm-0.0.0-py3.12.egg-info' (and everything under it)
+[2.061s] Copying ../../build/parol6_arm/parol6_arm.egg-info to /home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages/parol6_arm-0.0.0-py3.12.egg-info
+[2.062s] running install_scripts
+[2.225s] writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_arm/install.log'
+[2.278s] Invoked command in '/home/joler/idrop_arm_ws/src/parol6_arm' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_arm/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_arm/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_arm build --build-base /home/joler/idrop_arm_ws/build/parol6_arm/build install --record /home/joler/idrop_arm_ws/build/parol6_arm/install.log --single-version-externally-managed install_data

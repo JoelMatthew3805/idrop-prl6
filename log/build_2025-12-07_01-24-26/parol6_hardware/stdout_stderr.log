@@ -1,0 +1,36 @@
+running egg_info
+creating ../../build/parol6_hardware/parol6_hardware.egg-info
+writing ../../build/parol6_hardware/parol6_hardware.egg-info/PKG-INFO
+writing dependency_links to ../../build/parol6_hardware/parol6_hardware.egg-info/dependency_links.txt
+writing entry points to ../../build/parol6_hardware/parol6_hardware.egg-info/entry_points.txt
+writing requirements to ../../build/parol6_hardware/parol6_hardware.egg-info/requires.txt
+writing top-level names to ../../build/parol6_hardware/parol6_hardware.egg-info/top_level.txt
+writing manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'
+reading manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'
+writing manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/joler/idrop_arm_ws/build/parol6_hardware/build
+creating /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib
+creating /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware
+copying parol6_hardware/__init__.py -> /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware
+copying parol6_hardware/hardware_interface.py -> /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware
+running install
+running install_lib
+creating /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware
+copying /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware/__init__.py -> /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware
+copying /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware/hardware_interface.py -> /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware
+byte-compiling /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware/hardware_interface.py to hardware_interface.cpython-312.pyc
+running install_data
+creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index
+creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index
+creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index/packages
+copying resource/parol6_hardware -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index/packages
+copying package.xml -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware
+running install_egg_info
+Copying ../../build/parol6_hardware/parol6_hardware.egg-info to /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware-0.0.0-py3.12.egg-info
+running install_scripts
+Installing circular_motion_planner script to /home/joler/idrop_arm_ws/install/parol6_hardware/lib/parol6_hardware
+Installing hardware_interface script to /home/joler/idrop_arm_ws/install/parol6_hardware/lib/parol6_hardware
+writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_hardware/install.log'

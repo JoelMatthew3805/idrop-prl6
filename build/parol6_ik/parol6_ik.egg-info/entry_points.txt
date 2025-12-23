@@ -1,0 +1,7 @@
+[console_scripts]
+arm_homing_publisher = parol6_ik.arm_homing_publisher:main
+circular_motion_executor = parol6_ik.circular_motion_executor:main
+circular_motion_planner = parol6_ik.circular_motion_planner:main
+ik_node = parol6_ik.ik_node:main
+joint_trajectory_to_joint_command = parol6_ik.joint_trajectory_to_joint_command:main
+joint_trajectory_to_joint_state = parol6_ik.joint_trajectory_to_joint_state:main

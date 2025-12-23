@@ -1,0 +1,40 @@
+[2.411s] Invoking command in '/home/joler/idrop_arm_ws/src/parol6_hardware': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_hardware build --build-base /home/joler/idrop_arm_ws/build/parol6_hardware/build install --record /home/joler/idrop_arm_ws/build/parol6_hardware/install.log --single-version-externally-managed install_data
+[2.944s] running egg_info
+[2.945s] creating ../../build/parol6_hardware/parol6_hardware.egg-info
+[2.987s] writing ../../build/parol6_hardware/parol6_hardware.egg-info/PKG-INFO
+[2.991s] writing dependency_links to ../../build/parol6_hardware/parol6_hardware.egg-info/dependency_links.txt
+[2.991s] writing entry points to ../../build/parol6_hardware/parol6_hardware.egg-info/entry_points.txt
+[2.991s] writing requirements to ../../build/parol6_hardware/parol6_hardware.egg-info/requires.txt
+[2.991s] writing top-level names to ../../build/parol6_hardware/parol6_hardware.egg-info/top_level.txt
+[2.991s] writing manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'
+[3.078s] reading manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'
+[3.079s] writing manifest file '../../build/parol6_hardware/parol6_hardware.egg-info/SOURCES.txt'
+[3.079s] running build
+[3.079s] running build_py
+[3.079s] creating /home/joler/idrop_arm_ws/build/parol6_hardware/build
+[3.080s] creating /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib
+[3.080s] creating /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware
+[3.080s] copying parol6_hardware/__init__.py -> /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware
+[3.080s] copying parol6_hardware/hardware_interface.py -> /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware
+[3.081s] running install
+[3.091s] running install_lib
+[3.128s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware
+[3.128s] copying /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware/__init__.py -> /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware
+[3.128s] copying /home/joler/idrop_arm_ws/build/parol6_hardware/build/lib/parol6_hardware/hardware_interface.py -> /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware
+[3.129s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware/__init__.py to __init__.cpython-312.pyc
+[3.129s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware/hardware_interface.py to hardware_interface.cpython-312.pyc
+[3.133s] running install_data
+[3.133s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index
+[3.133s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index
+[3.133s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index/packages
+[3.133s] copying resource/parol6_hardware -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index/packages
+[3.134s] copying package.xml -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware
+[3.134s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/launch
+[3.134s] copying launch/hardware_interface.launch.py -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/launch
+[3.134s] copying launch/circular_motion_hardware.launch.py -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/launch
+[3.134s] running install_egg_info
+[3.177s] Copying ../../build/parol6_hardware/parol6_hardware.egg-info to /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6_hardware-0.0.0-py3.12.egg-info
+[3.179s] running install_scripts
+[3.440s] Installing hardware_interface script to /home/joler/idrop_arm_ws/install/parol6_hardware/bin
+[3.441s] writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_hardware/install.log'
+[3.508s] Invoked command in '/home/joler/idrop_arm_ws/src/parol6_hardware' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_hardware build --build-base /home/joler/idrop_arm_ws/build/parol6_hardware/build install --record /home/joler/idrop_arm_ws/build/parol6_hardware/install.log --single-version-externally-managed install_data

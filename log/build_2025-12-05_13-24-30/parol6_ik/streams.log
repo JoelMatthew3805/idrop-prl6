@@ -1,0 +1,56 @@
+[2.451s] Invoking command in '/home/joler/idrop_arm_ws/src/parol6_ik': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_ik/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_ik build --build-base /home/joler/idrop_arm_ws/build/parol6_ik/build install --record /home/joler/idrop_arm_ws/build/parol6_ik/install.log --single-version-externally-managed install_data
+[2.997s] running egg_info
+[2.997s] creating ../../build/parol6_ik/parol6_ik.egg-info
+[3.044s] writing ../../build/parol6_ik/parol6_ik.egg-info/PKG-INFO
+[3.044s] writing dependency_links to ../../build/parol6_ik/parol6_ik.egg-info/dependency_links.txt
+[3.044s] writing entry points to ../../build/parol6_ik/parol6_ik.egg-info/entry_points.txt
+[3.045s] writing requirements to ../../build/parol6_ik/parol6_ik.egg-info/requires.txt
+[3.045s] writing top-level names to ../../build/parol6_ik/parol6_ik.egg-info/top_level.txt
+[3.045s] writing manifest file '../../build/parol6_ik/parol6_ik.egg-info/SOURCES.txt'
+[3.126s] reading manifest file '../../build/parol6_ik/parol6_ik.egg-info/SOURCES.txt'
+[3.127s] writing manifest file '../../build/parol6_ik/parol6_ik.egg-info/SOURCES.txt'
+[3.127s] running build
+[3.127s] running build_py
+[3.128s] creating /home/joler/idrop_arm_ws/build/parol6_ik/build
+[3.128s] creating /home/joler/idrop_arm_ws/build/parol6_ik/build/lib
+[3.128s] creating /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik
+[3.129s] copying parol6_ik/circular_motion_planner.py -> /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik
+[3.129s] copying parol6_ik/ik_node.py -> /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik
+[3.129s] copying parol6_ik/__init__.py -> /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik
+[3.129s] copying parol6_ik/arm_homing_publisher.py -> /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik
+[3.129s] copying parol6_ik/joint_trajectory_to_joint_state.py -> /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik
+[3.129s] copying parol6_ik/stepper_angle_publisher.py -> /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik
+[3.130s] running install
+[3.153s] running install_lib
+[3.222s] creating /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik
+[3.223s] copying /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik/circular_motion_planner.py -> /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik
+[3.223s] copying /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik/ik_node.py -> /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik
+[3.223s] copying /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik/__init__.py -> /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik
+[3.224s] copying /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik/arm_homing_publisher.py -> /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik
+[3.224s] copying /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik/joint_trajectory_to_joint_state.py -> /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik
+[3.224s] copying /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik/stepper_angle_publisher.py -> /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik
+[3.226s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik/circular_motion_planner.py to circular_motion_planner.cpython-312.pyc
+[3.232s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik/ik_node.py to ik_node.cpython-312.pyc
+[3.240s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik/__init__.py to __init__.cpython-312.pyc
+[3.241s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik/arm_homing_publisher.py to arm_homing_publisher.cpython-312.pyc
+[3.242s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik/joint_trajectory_to_joint_state.py to joint_trajectory_to_joint_state.cpython-312.pyc
+[3.243s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik/stepper_angle_publisher.py to stepper_angle_publisher.cpython-312.pyc
+[3.245s] running install_data
+[3.245s] creating /home/joler/idrop_arm_ws/install/parol6_ik/share/ament_index
+[3.246s] creating /home/joler/idrop_arm_ws/install/parol6_ik/share/ament_index/resource_index
+[3.246s] creating /home/joler/idrop_arm_ws/install/parol6_ik/share/ament_index/resource_index/packages
+[3.246s] copying resource/parol6_ik -> /home/joler/idrop_arm_ws/install/parol6_ik/share/ament_index/resource_index/packages
+[3.246s] copying package.xml -> /home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik
+[3.247s] creating /home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/launch
+[3.247s] copying launch/ik_rviz.launch.py -> /home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/launch
+[3.247s] copying launch/circular_motion.launch.py -> /home/joler/idrop_arm_ws/install/parol6_ik/share/parol6_ik/launch
+[3.247s] running install_egg_info
+[3.287s] Copying ../../build/parol6_ik/parol6_ik.egg-info to /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik-0.0.0-py3.12.egg-info
+[3.289s] running install_scripts
+[3.580s] Installing arm_homing_publisher script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[3.580s] Installing circular_motion_planner script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[3.581s] Installing ik_node script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[3.581s] Installing joint_trajectory_to_joint_state script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[3.581s] Installing test_joint_publisher script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[3.581s] writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_ik/install.log'
+[3.634s] Invoked command in '/home/joler/idrop_arm_ws/src/parol6_ik' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_ik/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_ik build --build-base /home/joler/idrop_arm_ws/build/parol6_ik/build install --record /home/joler/idrop_arm_ws/build/parol6_ik/install.log --single-version-externally-managed install_data

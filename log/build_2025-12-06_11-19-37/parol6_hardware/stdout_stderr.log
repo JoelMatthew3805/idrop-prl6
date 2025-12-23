@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating parol6_hardware.egg-info
+writing parol6_hardware.egg-info/PKG-INFO
+writing dependency_links to parol6_hardware.egg-info/dependency_links.txt
+writing entry points to parol6_hardware.egg-info/entry_points.txt
+writing requirements to parol6_hardware.egg-info/requires.txt
+writing top-level names to parol6_hardware.egg-info/top_level.txt
+writing manifest file 'parol6_hardware.egg-info/SOURCES.txt'
+reading manifest file 'parol6_hardware.egg-info/SOURCES.txt'
+writing manifest file 'parol6_hardware.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6-hardware.egg-link (link to .)
+Installing hardware_interface script to /home/joler/idrop_arm_ws/install/parol6_hardware/bin
+
+Installed /home/joler/idrop_arm_ws/build/parol6_hardware
+running symlink_data
+creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index
+creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index
+creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index/packages
+symbolically linking /home/joler/idrop_arm_ws/build/parol6_hardware/resource/parol6_hardware -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index/packages
+symbolically linking /home/joler/idrop_arm_ws/build/parol6_hardware/package.xml -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware
+creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/launch
+symbolically linking /home/joler/idrop_arm_ws/build/parol6_hardware/launch/hardware_interface.launch.py -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/launch

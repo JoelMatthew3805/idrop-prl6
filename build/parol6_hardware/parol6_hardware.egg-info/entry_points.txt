@@ -1,0 +1,5 @@
+[console_scripts]
+circular_motion_controller = parol6_hardware.circular_motion_controller:main
+hardware_interface = parol6_hardware.hardware_interface:main
+test_hardware_interface = parol6_hardware.test_hardware_interface:main
+vision_to_arm = parol6_hardware.vision_to_arm:main

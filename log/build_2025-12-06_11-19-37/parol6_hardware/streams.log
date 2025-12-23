@@ -1,0 +1,26 @@
+[1.268s] Invoking command in '/home/joler/idrop_arm_ws/build/parol6_hardware': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joler/idrop_arm_ws/build/parol6_hardware/build --no-deps symlink_data
+[1.781s] running develop
+[2.112s] running egg_info
+[2.113s] creating parol6_hardware.egg-info
+[2.146s] writing parol6_hardware.egg-info/PKG-INFO
+[2.147s] writing dependency_links to parol6_hardware.egg-info/dependency_links.txt
+[2.147s] writing entry points to parol6_hardware.egg-info/entry_points.txt
+[2.147s] writing requirements to parol6_hardware.egg-info/requires.txt
+[2.147s] writing top-level names to parol6_hardware.egg-info/top_level.txt
+[2.147s] writing manifest file 'parol6_hardware.egg-info/SOURCES.txt'
+[2.212s] reading manifest file 'parol6_hardware.egg-info/SOURCES.txt'
+[2.213s] writing manifest file 'parol6_hardware.egg-info/SOURCES.txt'
+[2.245s] running build_ext
+[2.246s] Creating /home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages/parol6-hardware.egg-link (link to .)
+[2.247s] Installing hardware_interface script to /home/joler/idrop_arm_ws/install/parol6_hardware/bin
+[2.247s] 
+[2.247s] Installed /home/joler/idrop_arm_ws/build/parol6_hardware
+[2.248s] running symlink_data
+[2.248s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index
+[2.248s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index
+[2.248s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index/packages
+[2.249s] symbolically linking /home/joler/idrop_arm_ws/build/parol6_hardware/resource/parol6_hardware -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/ament_index/resource_index/packages
+[2.249s] symbolically linking /home/joler/idrop_arm_ws/build/parol6_hardware/package.xml -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware
+[2.249s] creating /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/launch
+[2.249s] symbolically linking /home/joler/idrop_arm_ws/build/parol6_hardware/launch/hardware_interface.launch.py -> /home/joler/idrop_arm_ws/install/parol6_hardware/share/parol6_hardware/launch
+[2.303s] Invoked command in '/home/joler/idrop_arm_ws/build/parol6_hardware' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_hardware/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_hardware/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/joler/idrop_arm_ws/build/parol6_hardware/build --no-deps symlink_data

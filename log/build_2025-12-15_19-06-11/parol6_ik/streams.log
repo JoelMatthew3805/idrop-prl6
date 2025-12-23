@@ -1,0 +1,29 @@
+[0.973s] Invoking command in '/home/joler/idrop_arm_ws/src/parol6_ik': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_ik/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_ik build --build-base /home/joler/idrop_arm_ws/build/parol6_ik/build install --record /home/joler/idrop_arm_ws/build/parol6_ik/install.log --single-version-externally-managed install_data
+[1.184s] running egg_info
+[1.201s] writing ../../build/parol6_ik/parol6_ik.egg-info/PKG-INFO
+[1.201s] writing dependency_links to ../../build/parol6_ik/parol6_ik.egg-info/dependency_links.txt
+[1.201s] writing entry points to ../../build/parol6_ik/parol6_ik.egg-info/entry_points.txt
+[1.201s] writing requirements to ../../build/parol6_ik/parol6_ik.egg-info/requires.txt
+[1.201s] writing top-level names to ../../build/parol6_ik/parol6_ik.egg-info/top_level.txt
+[1.234s] reading manifest file '../../build/parol6_ik/parol6_ik.egg-info/SOURCES.txt'
+[1.234s] writing manifest file '../../build/parol6_ik/parol6_ik.egg-info/SOURCES.txt'
+[1.234s] running build
+[1.234s] running build_py
+[1.235s] copying parol6_ik/ik_node.py -> /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik
+[1.235s] running install
+[1.240s] running install_lib
+[1.256s] copying /home/joler/idrop_arm_ws/build/parol6_ik/build/lib/parol6_ik/ik_node.py -> /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik
+[1.257s] byte-compiling /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik/ik_node.py to ik_node.cpython-312.pyc
+[1.258s] running install_data
+[1.258s] running install_egg_info
+[1.275s] removing '/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik-0.0.0-py3.12.egg-info' (and everything under it)
+[1.275s] Copying ../../build/parol6_ik/parol6_ik.egg-info to /home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages/parol6_ik-0.0.0-py3.12.egg-info
+[1.276s] running install_scripts
+[1.381s] Installing arm_homing_publisher script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[1.381s] Installing circular_motion_executor script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[1.382s] Installing circular_motion_planner script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[1.382s] Installing ik_node script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[1.382s] Installing joint_trajectory_to_joint_command script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[1.382s] Installing joint_trajectory_to_joint_state script to /home/joler/idrop_arm_ws/install/parol6_ik/lib/parol6_ik
+[1.382s] writing list of installed files to '/home/joler/idrop_arm_ws/build/parol6_ik/install.log'
+[1.409s] Invoked command in '/home/joler/idrop_arm_ws/src/parol6_ik' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/joler/idrop_arm_ws/build/parol6_ik/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/joler/idrop_arm_ws/install/parol6_ik/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/parol6_ik build --build-base /home/joler/idrop_arm_ws/build/parol6_ik/build install --record /home/joler/idrop_arm_ws/build/parol6_ik/install.log --single-version-externally-managed install_data
